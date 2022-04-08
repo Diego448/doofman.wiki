@@ -30,3 +30,4 @@
 * **id** -> *id*
 * **patient_id** -> *id*
 * **notes** -> *text*
+* **appointment_date** -> *date*
