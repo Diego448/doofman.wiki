@@ -12,7 +12,6 @@
 * **telephone_number** -> *string*
 * **email** -> *string*
 * **status** -> *enum [active, inactive]*
-* **debt** -> *integer*
 
 ### Payment
 * **id** -> *id*
@@ -25,7 +24,7 @@
 * **id** -> *id*
 * **date** -> *datetime*
 * **patient_id** -> *id*
-* **status** -> *enum[scheduled, completed, cancelled]*
+* **status** -> *enum [scheduled, completed, cancelled]*
 
 ### Consult
 * **id** -> *id*
