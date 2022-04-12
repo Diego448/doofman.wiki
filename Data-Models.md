@@ -24,10 +24,12 @@
 ### Appointment
 * **id** -> *id*
 * **date** -> *datetime*
-* **patient_id* -> *id*
+* **patient_id** -> *id*
+* **status** -> *enum[scheduled, completed, cancelled]*
 
-### Clinic history
+### Consult
 * **id** -> *id*
 * **patient_id** -> *id*
 * **notes** -> *text*
-* **appointment_date** -> *date*
+* **appointment_id** -> *id*
+* **cost** -> *integer*
